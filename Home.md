@@ -13,8 +13,7 @@
 > - You can only use left and right arrow keys to navigate.
 
 
-Break down the game into parts.
 **Breakdown:**
-Pigs, Health, Score, etc.
+> - Pigs, Health, Score, etc.
 
-These parts will be broken into functions with described behaviours (in GitHub wiki)
+These parts will be broken into functions with described behaviors (in GitHub wiki)
