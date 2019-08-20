@@ -10,10 +10,21 @@
 **Rules:**
 > - You cannot hit the pigs, doing so will decrease your health/lives (heal bar at top of the screen)
 > - Get as many points as you can before you die (Score will be at top of the screen)
-> - You can only use left and right arrow keys to navigate.
+> - You can only use the left and right arrow keys to navigate.
 
 
 **Breakdown:**
 > - Pigs, Health, Score, etc.
 
 These parts will be broken into functions with described behaviors (in GitHub wiki)
+> - Score
+    - The score
+> - Health
+    - Health Bar/Lives
+> - Pigs
+    - Movements
+> - Plane
+    - Movements
+    - 
+> - 
+    -
