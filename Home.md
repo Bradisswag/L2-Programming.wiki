@@ -1,17 +1,15 @@
 
 	               **Avoid the jellyfish.**
 
-> - Avoid the jellyfish by using your player(Spongebob) to dodge the jellyfish to get a score.
-  You will get points depending on how long you live for.
+> - Avoid the jellyfish by using your player(Spongebob) to dodge the jellyfish to get a survive.
 > - Use your left and right arrow keys to dodge the flying pigs.
-> - You will have limited health/lives, so make it count.
-> - The objective is to dodge as many pigs falling while trying to stay alive.
-     - May be more than just flying pigs...
-> - The game gets harder as the time increases
+> - You will have limited health/lives, so make it count. (These increase per difficulty)
+> - The objective is to dodge as many jellyfish falling while trying to stay alive.
+> - The game gets harder
 
 **Rules:**
-> - You cannot hit the pigs, doing so will decrease your health/lives (heal bar at top of the screen)
-> - Get as many points as you can before you die (Score will be at top of the screen)
+> - You cannot hit the jellyfish, doing so will decrease your health/lives (live count at top of the screen)
+> - Try and survive the time to survive (15 seconds) (time will be at top of the screen)
 > - You can only use the left and right arrow keys to navigate.
 
 **Breakdown:**
@@ -27,5 +25,3 @@
 > - Player
     - Movements
     - Animation
-> - 
-    -
