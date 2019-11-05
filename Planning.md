@@ -3,25 +3,70 @@ Planning:
 List of variables you will need (copy paste from your code but simplify = no numbers written in)
 
 Variables 
-	playerXpos, playerYpos, playerSize(Const)
-	playerXspeed, playerYspeed
-	
-	gameRun = true // this is for running game and game over
+	//Game
+        var gameRun
+        var isThereAUsername
+        var leftArrowKeyPressed
+        var rightArrowKeyPressed
+        var spacebarPressed
+        var timer
+        var timerSeconds
+        var difficulty
+        var oneKeyPressed
+        var twoKeyPressed
+        var threeKeyPressed
+        var lives
+        var winner
+        var loser;
+        var startScreen
+        var timerRun
+        var beatTime
+
+        //Player SpriteSheet Vairables
+        var playerSxPos
+        var playerSyPos
+        const PLAYER_S_WIDTH
+        const PLAYER_S_HEIGHT
+        var playerDxPos
+        var playerDyPos
+        var playerDwidth
+        var playerDheight
+
+        var playerSpritesheetXY
+        var playerImgTotal
+        var rowCount = 0;
+
+        //Player Variables
+        var playerXpos
+        var playerYpos
+        var playerWidth
+        var playerHeight
+
+        var playerSize
+        var playerXspeed
+        var playerYspeed
+
+        var LEFT_KEY
+        var RIGHT_KEY
+        var leftKeyPressed
+        var rightKeyPressed
 	
 Array 
-	Enemies (old muliple objects for enemy info)
+	Jellyfish (old muliple objects for enemy info)
 
 Object 
-	enemy
-	- Enemy variables
+	Jellyfish
 	
-	enemyXpos,enemyYpos,
-	enemySize,enemyXspeed
-	,enemyYspeed
+	jellyfishHeight,jellyfishWidth,
+	jellyXpos,jellyYpos
+	,jellyYspeed.jellyXspeed,jellyWidth,jellyHeight,jellyCount,jellyArray
 	
 Events
-	Keydown // runs keyPressed function 
-	Keyup // runs keyPressed function
+	Keyleft // runs keyPressed function 
+	Keyright // runs keyPressed function
+        1 // Easy mode
+        2 // Medium Mode
+        3 // Hard mode
 
 Functions 
 	Mainloop // runs 60times per second basic runs game
@@ -32,22 +77,27 @@ Functions
 	playerMove
 		// if keypressed == true (eg left_key)
 			Then change playerXpos by playerXspeed
-		// same applies for vertrical movement by playerYpos and player Yspeed changes needed
+		// same applies for right key movement
 	
-	makeEnemy
+	makeJelly
 		// get all enemy variables
 		// create enemy object that holds variables
 		// push enemy object into enemies array
 	
-	drawEnemies
-		//forEach loop through enemies array and draw using colorRect function
+	drawJellys
+		//forEach loop through jellys array and draw using colorRect function
 	
-	moveEnemies 
-		//forEach loop through enemies array moving changing x and y pos
-		// if enemy is out of bottom edge of canvas then move back to top and move down the screen again 
-		// if touching player then set gamerun to false
+	jellyMovement
+		//forEach loop through jellys array moving changing x and y pos
+		// if jelly is out of bottom edge of canvas then teleport back to top and move down the screen again 
+		// if touching player then remove a live and teleport to top of canvas
 	
 	
-	colorRect
-		// draws rectangle gets x,y,w,h, color 
+	function colorRect // color
+
+        function drawSprite // draw sprite
+
+        function drawText // texts
+
+        function drawImg // Img draw
 
